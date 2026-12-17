@@ -4,6 +4,18 @@ class Component extends ZECO.PageLogic {
   state = { w: null, open: null, scrolled: false, menuOpen: false, mAbout: false, mServices: false, spIdx: 0, spPaused: false };
   talks = [
     {
+      "year": "2026",
+      "title": "AUCBM: Understanding the Domain and Impact of AI in Heavy Industry",
+      "assoc": "",
+      "desc": "How AI reshapes cost, output, and performance across heavy industry."
+    },
+    {
+      "year": "2026",
+      "title": "INTERCEM Istanbul: Driving Digital Transformation",
+      "assoc": "",
+      "desc": "Where AI creates value in heavy industry operations, and the risks leaders need to manage as they adopt it."
+    },
+    {
       "year": "2025",
       "title": "Lunch & Learn Webinar: Using AI to Power Go-To-Market Growth",
       "assoc": "",
@@ -50,18 +62,6 @@ class Component extends ZECO.PageLogic {
       "title": "Speaker at NGL Infrastructure Visualization Project",
       "assoc": "Associated with ZE Power Engineering",
       "desc": "Uncovering bottlenecks and delivery constraints in the Permian Basin NGL market."
-    },
-    {
-      "year": "2018",
-      "title": "Speaker at Latin American Energy Infrastructure Reform",
-      "assoc": "Associated with ZE Power Engineering",
-      "desc": "Mexico's energy deregulation and related infrastructure risks during regulatory transition."
-    },
-    {
-      "year": "Multi-decade",
-      "title": "North American Market Transparency Initiative",
-      "assoc": "Associated with ZE Power Engineering",
-      "desc": "Translating complex federal energy regulation into actionable market insight."
     }
   ];
   rootRef = ZECO.createRef();

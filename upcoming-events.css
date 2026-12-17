@@ -5,12 +5,13 @@ a{color:#fff}
 a:hover{color:#fff}
 html{scroll-behavior:smooth}
 :focus-visible{outline:2px solid #fff;outline-offset:3px}
+@keyframes zfade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes zdrift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(4%,-3%,0) scale(1.08)}100%{transform:translate3d(-3%,4%,0) scale(.96)}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
 /* Hover / focus states */
 .zh1:hover{color:#fff !important;text-decoration-color:#DA272F !important}
-.zh2:hover{text-decoration-color:#DA272F !important}
+.zh2:hover{color:#fff !important;text-decoration-color:#DA272F !important}
 .zh3:hover{background:rgba(0,0,0,.38) !important;color:#fff !important}
 .zh4:focus{background:rgba(0,0,0,.38) !important;color:#fff !important}
 .zh5:hover{background:rgba(0,0,0,.38) !important;color:#fff !important}

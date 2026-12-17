@@ -9,7 +9,7 @@ a:hover{color:#fff}
 
 /* Hover / focus states */
 .zh1:hover{color:#fff !important;text-decoration-color:#DA272F !important}
-.zh2:hover{text-decoration-color:#DA272F !important}
+.zh2:hover{color:#fff !important;text-decoration-color:#DA272F !important}
 .zh3:hover{background:rgba(0,0,0,.38) !important;color:#fff !important}
 .zh4:focus{background:rgba(0,0,0,.38) !important;color:#fff !important}
 .zh5:hover{background:rgba(0,0,0,.38) !important;color:#fff !important}
@@ -41,16 +41,14 @@ a:hover{color:#fff}
 .zh31:hover{transform:scale(1.03) !important}
 .zh32:hover{transform:scale(1.03) !important}
 .zh33:hover{border-color:#fff !important;background:rgba(255,255,255,.06) !important;color:#fff !important}
-.zh34:hover{background:#B51F26 !important;color:#fff !important}
+.zh34:hover{border-color:#fff !important;background:rgba(255,255,255,.06) !important;color:#fff !important}
 .zh35:hover{border-color:#fff !important;background:rgba(255,255,255,.06) !important;color:#fff !important}
-.zh36:hover{border-color:#fff !important;background:rgba(255,255,255,.06) !important;color:#fff !important}
-.zh37:hover{background:#fff !important;color:#000 !important}
-.zh38:hover{background:#fff !important;border-color:#fff !important;color:#000 !important}
-.zh39:hover{background:#DA272F !important;box-shadow:0 0 0 3px rgba(218,39,47,.35) !important;color:#fff !important}
+.zh36:hover{background:#DA272F !important;box-shadow:0 0 0 3px rgba(218,39,47,.35) !important;color:#fff !important}
+.zh37:hover{background:#DA272F !important;box-shadow:0 0 0 3px rgba(218,39,47,.35) !important;color:#fff !important}
+.zh38:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
+.zh39:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
 .zh40:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
 .zh41:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
 .zh42:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
 .zh43:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
 .zh44:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
-.zh45:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}
-.zh46:hover{color:#fff !important;text-decoration:underline !important;text-decoration-color:#DA272F !important}

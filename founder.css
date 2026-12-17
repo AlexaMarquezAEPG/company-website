@@ -9,7 +9,7 @@ a:hover{color:#fff}
 
 /* Hover / focus states */
 .zh1:hover{color:#fff !important;text-decoration-color:#DA272F !important}
-.zh2:hover{text-decoration-color:#DA272F !important}
+.zh2:hover{color:#fff !important;text-decoration-color:#DA272F !important}
 .zh3:hover{background:rgba(0,0,0,.38) !important;color:#fff !important}
 .zh4:focus{background:rgba(0,0,0,.38) !important;color:#fff !important}
 .zh5:hover{background:rgba(0,0,0,.38) !important;color:#fff !important}

@@ -109,7 +109,7 @@ class Component extends ZECO.PageLogic {
       evBlur: (e) => { if (!e.currentTarget.contains(e.relatedTarget)) this.setState({ evPaused: false }); },
       evLive: s.evPaused ? 'polite' : 'off',
       evCols: isMobile ? 'minmax(0,1fr)' : 'minmax(0,1fr) minmax(0,1.25fr)', evImgOrder: -1, evImgAR: isMobile ? '4/3' : 'auto',
-      alexaCols: isMobile ? 'minmax(0,1fr)' : '112px minmax(0,1fr)', portraitW: isMobile ? '160px' : '100%',
+      alexaCols: isMobile ? 'minmax(0,1fr)' : '140px minmax(0,1fr)', portraitW: isMobile ? '160px' : '100%',
       sent: s.sent, notSent: !s.sent,
       submit: this.submitForm, formError: !!s.formError, formErrorMsg: s.formError || '',
       ctaGlow: ZECO.h(ZECO.Fragment, null,
