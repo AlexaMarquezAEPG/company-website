@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What We Do | ZECO</title>
 <meta name="description" content="ZECO plans and coordinates corporate events, conferences, learning programmes, and professional gatherings, with in-person, virtual, and hybrid delivery.">
-<link rel="icon" type="image/png" href="assets/zeco-logo.png">
+<link rel="icon" type="image/png" href="zeco-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/what-we-do.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="what-we-do.css">
 </head>
 <body>
 <div data-ref="rootRef" style="container-type:inline-size;width:100%;background:#000;color:#fff;font-family:Manrope,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65;overflow-x:clip">
@@ -19,7 +19,7 @@
 <header style="position:absolute;top:0;left:0;right:0;background:rgba(0,0,0,0);backdrop-filter:blur(0px);-webkit-backdrop-filter:blur(0px);transition:background .35s ease,backdrop-filter .35s ease,-webkit-backdrop-filter .35s ease" data-zb="0">
   <z-if data-if="isDesktop">
     <div style="max-width:1320px;margin:0 auto;height:72px;padding:0 clamp(20px,4cqw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:24px">
-      <a href="index.html" aria-label="ZECO home" style="justify-self:start;display:flex;text-decoration:none"><img src="assets/zeco-logo-white.png" alt="ZECO" style="display:block;height:30px;width:auto"></a>
+      <a href="index.html" aria-label="ZECO home" style="justify-self:start;display:flex;text-decoration:none"><img src="zeco-logo-white.png" alt="ZECO" style="display:block;height:30px;width:auto"></a>
       <nav data-ref="navRef" aria-label="Main" style="display:flex;align-items:center;gap:6px">
         <a href="founder.html" style="display:flex;align-items:center;height:72px;padding:0 16px;color:#fff;text-decoration-line:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:9px;transition:text-decoration-color .2s;font-size:15px;font-weight:500" class="zh1">About the founder</a>
         <div style="position:relative" data-on="mouseenter:openServices mouseleave:closeMenus focusout:blurMenu">
@@ -40,7 +40,7 @@
   </z-if>
   <z-if data-if="isMobile" hidden="">
     <div style="height:64px;padding:0 clamp(20px,4cqw,56px);display:flex;align-items:center;justify-content:space-between">
-      <a href="index.html" aria-label="ZECO home" style="display:flex;text-decoration:none"><img src="assets/zeco-logo-white.png" alt="ZECO" style="display:block;height:28px;width:auto"></a>
+      <a href="index.html" aria-label="ZECO home" style="display:flex;text-decoration:none"><img src="zeco-logo-white.png" alt="ZECO" style="display:block;height:28px;width:auto"></a>
       <button type="button" aria-expanded="false" aria-controls="m-nav" aria-label="Open menu" style="width:46px;height:46px;margin-right:-4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.28);border-radius:8px;cursor:pointer;position:relative" data-zb="4" data-on="click:toggleMenu">
         <z-if data-if="menuClosed">
           <span style="width:20px;height:2px;background:#fff"></span>
@@ -102,19 +102,19 @@
         <div aria-hidden="true" style="position:absolute;left:50%;bottom:calc(4% - 5px);width:10px;height:10px;transform:translateX(-50%);background:#DA272F;border-radius:50%;box-shadow:0 0 0 5px rgba(218,39,47,.2);pointer-events:none"></div>
         <div style="position:absolute;left:50%;top:44%;width:183px;aspect-ratio:4/5;transform:translate(-50%,-50%);transform-style:preserve-3d" data-zb="10">
           <div style="position:absolute;inset:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#141414;color:#AEAEAE;box-shadow:0 30px 60px rgba(0,0,0,.6);transform:translate3d(0.0px,0,0.0px) rotateY(0.0deg) scale(2.000);opacity:1.000;filter:brightness(1.000);transition:transform .8s cubic-bezier(.65,0,.35,1),opacity .8s ease,filter .8s ease" data-zb="11">
-            <image-slot id="wwd-corporate" shape="rect" placeholder="Photo: corporate meeting or leadership offsite" src="images/wwd-corporate.webp"></image-slot>
+            <image-slot id="wwd-corporate" shape="rect" placeholder="Photo: corporate meeting or leadership offsite" src="wwd-corporate.webp"></image-slot>
             <z-if data-if="c0.side" hidden=""><button type="button" tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;background:transparent;border:0;cursor:pointer" data-on="click:c0.go"></button></z-if>
           </div>
           <div style="position:absolute;inset:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#141414;color:#AEAEAE;box-shadow:0 30px 60px rgba(0,0,0,.6);transform:translate3d(292.5px,0,-292.5px) rotateY(45.0deg) scale(1.016);opacity:0.464;filter:brightness(0.725);transition:transform .8s cubic-bezier(.65,0,.35,1),opacity .8s ease,filter .8s ease" data-zb="12">
-            <image-slot id="wwd-conferences" shape="rect" placeholder="Photo: conference keynote or workshop" src="images/wwd-conferences.webp"></image-slot>
+            <image-slot id="wwd-conferences" shape="rect" placeholder="Photo: conference keynote or workshop" src="wwd-conferences.webp"></image-slot>
             <z-if data-if="c1.side"><button type="button" tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;background:transparent;border:0;cursor:pointer" data-on="click:c1.go"></button></z-if>
           </div>
           <div style="position:absolute;inset:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#141414;color:#AEAEAE;box-shadow:0 30px 60px rgba(0,0,0,.6);transform:translate3d(-0.0px,0,-584.9px) rotateY(-90.0deg) scale(1.000);opacity:0.200;filter:brightness(0.450);transition:transform .8s cubic-bezier(.65,0,.35,1),opacity .8s ease,filter .8s ease" data-zb="13">
-            <image-slot id="wwd-networking" shape="rect" placeholder="Photo: networking event or roundtable" src="images/wwd-networking.webp"></image-slot>
+            <image-slot id="wwd-networking" shape="rect" placeholder="Photo: networking event or roundtable" src="wwd-networking.webp"></image-slot>
             <z-if data-if="c2.side"><button type="button" tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;background:transparent;border:0;cursor:pointer" data-on="click:c2.go"></button></z-if>
           </div>
           <div style="position:absolute;inset:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#141414;color:#AEAEAE;box-shadow:0 30px 60px rgba(0,0,0,.6);transform:translate3d(-292.5px,0,-292.5px) rotateY(-45.0deg) scale(1.016);opacity:0.464;filter:brightness(0.725);transition:transform .8s cubic-bezier(.65,0,.35,1),opacity .8s ease,filter .8s ease" data-zb="14">
-            <image-slot id="wwd-virtual" shape="rect" placeholder="Photo: hybrid event or virtual production" src="images/wwd-virtual.webp"></image-slot>
+            <image-slot id="wwd-virtual" shape="rect" placeholder="Photo: hybrid event or virtual production" src="wwd-virtual.webp"></image-slot>
             <z-if data-if="c3.side"><button type="button" tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;background:transparent;border:0;cursor:pointer" data-on="click:c3.go"></button></z-if>
           </div>
         </div>
@@ -209,7 +209,7 @@
   <div style="margin:0 auto;display:flex;flex-direction:column;gap:16px">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 36px">
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px">
-        <a href="index.html" aria-label="ZECO home" style="display:flex;text-decoration:none"><img src="assets/zeco-logo-white.png" alt="ZECO" style="display:block;height:30px;width:auto"></a>
+        <a href="index.html" aria-label="ZECO home" style="display:flex;text-decoration:none"><img src="zeco-logo-white.png" alt="ZECO" style="display:block;height:30px;width:auto"></a>
         <p style="margin:0;font-size:14px;color:#AEAEAE">Corporate, learning, and networking event management.</p>
       </div>
       <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:0 22px">
@@ -227,9 +227,9 @@
 </footer>
 </div>
 <script type="application/json" id="zb-data">[[{"k":"s","p":"background","t":[{"p":"hdrBg"}]},{"k":"s","p":"backdrop-filter","t":[{"p":"hdrBlur"}]},{"k":"s","p":"-webkit-backdrop-filter","t":[{"p":"hdrBlur"}]}],[{"k":"s","p":"text-decoration-color","t":[{"p":"servicesDeco"}]}],[{"k":"a","n":"aria-expanded","t":[{"p":"servicesOpen"}],"w":1}],[{"k":"s","p":"transform","t":[{"p":"servicesChev"}]}],[{"k":"a","n":"aria-expanded","t":[{"p":"menuOpen"}],"w":1},{"k":"a","n":"aria-label","t":[{"p":"menuLabel"}],"w":1}],[{"k":"a","n":"aria-expanded","t":[{"p":"mServices"}],"w":1}],[{"k":"s","p":"opacity","t":[{"p":"glowOpacity"}]}],[{"k":"s","p":"grid-template-columns","t":[{"p":"svcCols"}]}],[{"k":"s","p":"height","t":[{"p":"stageH"}]},{"k":"s","p":"cursor","t":[{"p":"ringCursor"}]}],[{"k":"s","p":"width","t":[{"p":"floorW"}]},{"k":"s","p":"height","t":[{"p":"floorH"}]}],[{"k":"s","p":"width","t":[{"p":"cardW"}]}],[{"k":"s","p":"transform","t":[{"p":"c0.t"}]},{"k":"s","p":"opacity","t":[{"p":"c0.o"}]},{"k":"s","p":"filter","t":[{"p":"c0.f"}]},{"k":"s","p":"transition","t":[{"p":"ringTr"}]}],[{"k":"s","p":"transform","t":[{"p":"c1.t"}]},{"k":"s","p":"opacity","t":[{"p":"c1.o"}]},{"k":"s","p":"filter","t":[{"p":"c1.f"}]},{"k":"s","p":"transition","t":[{"p":"ringTr"}]}],[{"k":"s","p":"transform","t":[{"p":"c2.t"}]},{"k":"s","p":"opacity","t":[{"p":"c2.o"}]},{"k":"s","p":"filter","t":[{"p":"c2.f"}]},{"k":"s","p":"transition","t":[{"p":"ringTr"}]}],[{"k":"s","p":"transform","t":[{"p":"c3.t"}]},{"k":"s","p":"opacity","t":[{"p":"c3.o"}]},{"k":"s","p":"filter","t":[{"p":"c3.f"}]},{"k":"s","p":"transition","t":[{"p":"ringTr"}]}],[{"k":"s","p":"min-height","t":[{"p":"panelMinH"}]}],[{"k":"a","n":"aria-pressed","t":[{"p":"svcTabs.0.on"}],"w":1},{"k":"s","p":"border-top","t":["2px solid ",{"p":"svcTabs.0.line"}]},{"k":"s","p":"color","t":[{"p":"svcTabs.0.color"}]}],[{"k":"s","p":"color","t":[{"p":"svcTabs.0.numColor"}]}],[{"k":"a","n":"aria-pressed","t":[{"p":"svcTabs.1.on"}],"w":1},{"k":"s","p":"border-top","t":["2px solid ",{"p":"svcTabs.1.line"}]},{"k":"s","p":"color","t":[{"p":"svcTabs.1.color"}]}],[{"k":"s","p":"color","t":[{"p":"svcTabs.1.numColor"}]}],[{"k":"a","n":"aria-pressed","t":[{"p":"svcTabs.2.on"}],"w":1},{"k":"s","p":"border-top","t":["2px solid ",{"p":"svcTabs.2.line"}]},{"k":"s","p":"color","t":[{"p":"svcTabs.2.color"}]}],[{"k":"s","p":"color","t":[{"p":"svcTabs.2.numColor"}]}],[{"k":"a","n":"aria-pressed","t":[{"p":"svcTabs.3.on"}],"w":1},{"k":"s","p":"border-top","t":["2px solid ",{"p":"svcTabs.3.line"}]},{"k":"s","p":"color","t":[{"p":"svcTabs.3.color"}]}],[{"k":"s","p":"color","t":[{"p":"svcTabs.3.numColor"}]}],[{"k":"s","p":"opacity","t":[{"p":"glowOpacity"}]}]]</script>
-<script src="js/config.js"></script>
-<script src="js/image-slot.js"></script>
-<script src="js/runtime.js"></script>
-<script src="js/pages/what-we-do.js"></script>
+<script src="config.js"></script>
+<script src="image-slot.js"></script>
+<script src="runtime.js"></script>
+<script src="what-we-do.js"></script>
 </body>
 </html>
